@@ -1,20 +1,35 @@
-# Desert Race 3D
 
-لعبة سباق صحراوي ثلاثية الأبعاد بسيطة تعمل في المتصفح باستخدام Three.js.
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desert Race 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <div id="hud">
+      <div class="panel">
+        <div>السرعة</div>
+        <strong><span id="speed">0</span> KM/H</strong>
+      </div>
+      <div class="panel">
+        <div>المسافة</div>
+        <strong><span id="distance">0</span> M</strong>
+      </div>
+    </div>
 
-## الملفات
-- `index.html`: اللعبة كاملة (HTML وCSS وJavaScript).
+    <div id="message">DESERT RACE 3D</div>
 
-## التشغيل محلياً
-افتح `index.html` عبر خادم محلي، أو ارفع الملف إلى GitHub Pages. لأن اللعبة تستورد Three.js من CDN، يلزم اتصال بالإنترنت.
+    <div id="controls">
+      <button id="left" aria-label="يسار">◀</button>
+      <button id="right" aria-label="يمين">▶</button>
+    </div>
 
-## النشر على GitHub Pages
-1. افتح مستودع GitHub الخاص بك.
-2. ارفع `index.html` إلى جذر المستودع مباشرة (وليس داخل مجلد فرعي).
-3. من Settings > Pages اختر Deploy from a branch.
-4. اختر `main` ثم `/ (root)` ثم Save.
-5. انتظر اكتمال النشر وافتح رابط Pages.
+    <div id="help">استخدم الأسهم أو A و D للتحكم</div>
+  </div>
 
-التحكم:
-- الهاتف: أزرار اليمين واليسار والتسارع والفرامل.
-- الكمبيوتر: الأسهم أو A/D للتحرك، السهم للأعلى للتسارع، والسهم للأسفل للفرامل.
+  <script type="module" src="game.js"></script>
+</body>
+</html>
